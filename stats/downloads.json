@@ -3,11 +3,11 @@
   "owner": "N6REJ",
   "repo": "mod_bearsfaq",
   "visibility": "public",
-  "generatedAt": "2026-12-11T22:43:05.339Z",
+  "generatedAt": "2026-12-12T21:23:29.750Z",
   "stats": {
     "total": 97,
     "day": 0,
-    "week": 15,
+    "week": 14,
     "month": 18
   },
   "partial": {
@@ -17,9 +17,9 @@
   },
   "snapshots": {
     "windowDays": 180,
-    "count": 62,
+    "count": 63,
     "firstDate": "2026-10-10",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-12",
     "series": {
       "2026-10-10": 25,
       "2026-10-11": 25,
@@ -82,7 +82,8 @@
       "2026-12-08": 97,
       "2026-12-09": 97,
       "2026-12-10": 97,
-      "2026-12-11": 97
+      "2026-12-11": 97,
+      "2026-12-12": 97
     }
   },
   "profile": {
